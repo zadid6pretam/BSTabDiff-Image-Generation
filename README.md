@@ -25,6 +25,9 @@ This repository reports **new exploratory image generation experiments** using B
 
 *Real MNIST | BSTabDiff with spatial ordering | small U-Net DDPM | TabDDPM. Rows show classes 0–9. The U-Net and TabDDPM runs are preliminary, single-seed, undertrained calibrations; this figure is not a comparison against converged image generation baselines.*
 
+![Real MNIST and generated digits from three diffusion models](figures/tabddpm_vs_bstabdiff_side_by_side.webp)
+
+
 ### MNIST calibration: identical evaluation pipeline
 
 The study uses a stratified 5,000-image training subset (seed 42) and evaluates a Logistic Regression classifier trained on 5,000 generated images against the official real MNIST test set. The corresponding Train on Real/Test on Real (TRTR) reference is **88.77%**.
