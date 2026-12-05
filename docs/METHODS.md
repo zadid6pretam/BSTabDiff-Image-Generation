@@ -10,7 +10,7 @@ TSTR: fit a Logistic Regression classifier on synthetic labeled images, then eva
 Reported FID/KID use a **custom CNN feature extractor**, not Inception-V3. FID values are meaningful only under the same extractor and preprocessing. A discriminator ROC AUC of 0.5 indicates chance-level separation; 1.0 indicates perfect separation by the tested discriminator, not an absolute measure of image quality.
 
 ## Coverage
-Precision, recall, diversity ratios, and nearest-neighbor comparisons are supplementary empirical diagnostics. Nearest-neighbor checks are not formal privacy guarantees.
+Precision, recall, diversity ratios, and nearest neighbor comparisons are supplementary empirical diagnostics. Nearest-neighbor checks are not formal privacy guarantees.
 
 ## Training budgets
 BSTabDiff experiments use epochs; baseline DDPM experiments use optimization steps. These units are not interchangeable. The reported U-Net and TabDDPM baselines are explicitly undertrained and single-seed.
