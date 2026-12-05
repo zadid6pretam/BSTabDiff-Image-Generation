@@ -27,6 +27,7 @@ This repository reports **new exploratory image generation experiments** using B
 
 ![Real MNIST and generated digits from three diffusion models](figures/tabddpm_vs_bstabdiff_side_by_side.webp)
 
+*Real MNIST | BSTabDiff with spatial ordering | TabDDPM*
 
 ### MNIST calibration: identical evaluation pipeline
 
